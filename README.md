@@ -114,7 +114,7 @@ Each CPU maintains three queues:
 **Using Make (Recommended)**
 
 ```bash
-git clone <https://github.com/kanujlol/Enhanced-MLFQ-Scheduler.git>
+git clone <https://github.com/praneeth-134/Enhanced-MLFQ-Scheduler.git>
 cd Enhanced-MLFQ_Scheduler
 make     # build
 make run # run
